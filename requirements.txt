@@ -1,0 +1,7 @@
+yfinance
+pandas-datareader>=0.11
+ecbdata
+pandas
+numpy
+matplotlib
+jupyter
